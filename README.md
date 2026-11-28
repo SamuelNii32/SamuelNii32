@@ -11,15 +11,17 @@ I bring over two years of professional experience working with SQL databases and
 ## Featured Projects
 
 ### [CasePilot](https://github.com/SamuelNii32/ai-case-learning-assistant)
-An AI-assisted case learning platform that transforms educational documents into interactive learning experiences.
+An AI-powered case-based learning platform for students and instructors. Students engage with educational case studies through an interactive AI reading coach, while instructors manage classes, assign learning materials, and create custom questions to guide student learning.  
+*Tested in a Humber College Web Development classroom and refined based on real user feedback.*
 
 **Engineering highlights:**
+- Retrieval-Augmented Generation (RAG) for document-grounded AI tutoring, supported by PDF extraction, vector indexing, and semantic retrieval.
 - Separate API and background worker architecture for asynchronous document processing.
-- PostgreSQL-backed job queues using `FOR UPDATE SKIP LOCKED`.
-- PDF extraction, vector indexing, authentication, and distributed rate limiting.
-- Performance testing with `k6` scenarios of up to 1,000 virtual users.
+- PostgreSQL-backed job queues using `FOR UPDATE SKIP LOCKED` for concurrent job processing.
+- Auth0 authentication, role-based authorization, and Redis-backed distributed rate limiting.
+- Performance and scalability testing using `k6`.
 
-**Stack:** .NET 10, Dapper, PostgreSQL, Redis, Azure Blob Storage, Auth0, k6.
+**Stack:** .NET 10, Dapper, PostgreSQL, Redis, Azure Blob Storage, Auth0, React, k6.
 
 ### [SportsArena](https://github.com/SamuelNii32/SportsQuiz)
 A real-time multiplayer sports trivia platform with tournament progression, live matches, and competitive gameplay.
